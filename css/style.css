@@ -315,6 +315,8 @@ main {
 .door--jesko.is-in:hover { border-color: rgba(255, 61, 129, 0.55); box-shadow: 0 34px 70px -34px rgba(255, 61, 129, 0.45); }
 .door--centodieci.is-in:hover { border-color: rgba(30, 79, 216, 0.55); box-shadow: 0 34px 70px -34px rgba(30, 79, 216, 0.5); }
 .door--amg.is-in:hover { border-color: rgba(0, 229, 192, 0.55); box-shadow: 0 34px 70px -34px rgba(0, 229, 192, 0.5); }
+.door--mclaren.is-in:hover { border-color: rgba(255, 128, 0, 0.55); box-shadow: 0 34px 70px -34px rgba(255, 128, 0, 0.45); }
+.door--porsche.is-in:hover { border-color: rgba(213, 0, 28, 0.58); box-shadow: 0 34px 70px -34px rgba(213, 0, 28, 0.5); }
 
 .door__media {
   position: relative;
@@ -360,6 +362,8 @@ main {
 .door--jesko .door__no { -webkit-text-stroke-color: rgba(255, 61, 129, 0.7); }
 .door--centodieci .door__no { -webkit-text-stroke-color: rgba(30, 79, 216, 0.7); }
 .door--amg .door__no { -webkit-text-stroke-color: rgba(0, 229, 192, 0.7); }
+.door--mclaren .door__no { -webkit-text-stroke-color: rgba(255, 128, 0, 0.7); }
+.door--porsche .door__no { -webkit-text-stroke-color: rgba(213, 0, 28, 0.72); }
 
 .door__body {
   display: flex;
@@ -382,6 +386,8 @@ main {
 .door--jesko .door__body { border-top-color: rgba(255, 61, 129, 0.35); }
 .door--centodieci .door__body { border-top-color: rgba(30, 79, 216, 0.35); }
 .door--amg .door__body { border-top-color: rgba(0, 229, 192, 0.35); }
+.door--mclaren .door__body { border-top-color: rgba(255, 128, 0, 0.35); }
+.door--porsche .door__body { border-top-color: rgba(213, 0, 28, 0.38); }
 
 .door__tag {
   font-family: var(--mono);
@@ -404,6 +410,8 @@ main {
 .door--jesko .door__tag { color: #ff6b9d; }
 .door--centodieci .door__tag { color: #6b8df0; }
 .door--amg .door__tag { color: #4fedd8; }
+.door--mclaren .door__tag { color: #ff9b38; }
+.door--porsche .door__tag { color: #ff4a5f; }
 
 .door__title {
   font-family: var(--display);
@@ -472,6 +480,8 @@ main {
 .door--jesko .spec b { color: #ff8fb5; }
 .door--centodieci .spec b { color: #9bb0f5; }
 .door--amg .spec b { color: #8bf3e6; }
+.door--mclaren .spec b { color: #ffb86b; }
+.door--porsche .spec b { color: #ff808f; }
 
 .door__enter {
   margin-top: 14px;
@@ -505,6 +515,8 @@ main {
 .door--jesko.is-in:hover .door__enter { color: #ff6ba1; border-color: #ff6ba1; }
 .door--centodieci.is-in:hover .door__enter { color: #5f83f0; border-color: #5f83f0; }
 .door--amg.is-in:hover .door__enter { color: #00e5c0; border-color: #00e5c0; }
+.door--mclaren.is-in:hover .door__enter { color: #ff8000; border-color: #ff8000; }
+.door--porsche.is-in:hover .door__enter { color: #ff3b52; border-color: #ff3b52; }
 
 /* ---------- 页脚 ---------- */
 .footer {
@@ -682,4 +694,23 @@ main {
   .hero__kicker, .hero__title, .hero__sub, .hero__line { opacity: 1; transform: none; }
   .door { opacity: 1; transform: none; }
   .cursor { display: none; }
+}
+
+/* hc:typography-wrap */
+p, figcaption, .sec-sub, .sec-lead {
+  text-wrap: pretty;
+}
+h1, h2, h3,
+blockquote,
+blockquote p,
+.manifesto__statement,
+.quote-clean,
+.quote-clean p,
+.quote,
+.quote p,
+.curtain__lead,
+.hero__sub,
+.hero__desc,
+.story__lead--center {
+  text-wrap: balance;
 }
